@@ -1,0 +1,11 @@
+node_modules/
+*.log
+.DS_Store
+# guard state: journals and locks never belong in git
+guard-state/
+*.ndjson
+journal.lock
+# secrets and real policies
+.env
+.env.*
+policy.json

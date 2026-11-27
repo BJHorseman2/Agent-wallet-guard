@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "maxIntentAgeSeconds": 120,
+  "chains": {
+    "solana": {
+      "kind": "solana",
+      "baseToken": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "maxInputPerTrade": "25000000",
+      "rollingDayInputLimit": "100000000",
+      "lifetimeInputLimit": "500000000",
+      "maxNativeSpend": "5000000",
+      "maxPriorityFeeLamports": "1000000",
+      "maxSigners": 1,
+      "requireFeePayer": true,
+      "allowLookupTables": true,
+      "allowedPrograms": {
+        "JUP6LkbZbjS1jKKwapdHNy74zcZ3tLUZoi5QNyVTaV4": {
+          "label": "Jupiter aggregator v6 - VERIFY THIS ADDRESS YOURSELF",
+          "swap": true
+        },
+        "ComputeBudget111111111111111111111111111111": {
+          "label": "Compute Budget"
+        },
+        "ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL": {
+          "label": "Associated Token Account program - Create and CreateIdempotent only",
+          "allowDataPrefixes": [
+            "00",
+            "01"
+          ]
+        },
+        "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA": {
+          "label": "SPL Token - CloseAccount and SyncNative only",
+          "allowDataPrefixes": [
+            "09",
+            "11"
+          ]
+        }
+      },
+      "rollingDayNativeLimit": "50000000"
+    },
+    "robinhood": {
+      "kind": "evm",
+      "chainId": 4663,
+      "baseToken": "0x5fc5360D0400a0Fd4f2af552ADD042D716F1d168",
+      "maxInputPerTrade": "25000000",
+      "rollingDayInputLimit": "100000000",
+      "lifetimeInputLimit": "500000000",
+      "maxNativeSpend": "2000000000000000",
+      "maxNativeValue": "0",
+      "maxFeeWei": "2000000000000000",
+      "allowedContracts": {
+        "0x0000000000000000000000000000000000000001": {
+          "label": "PLACEHOLDER - replace with the swap router you verified on the block explorer",
+          "selectors": [
+            "0x00000000"
+          ]
+        }
+      },
+      "allowedSpenders": [
+        "0x0000000000000000000000000000000000000001"
+      ],
+      "rollingDayNativeLimit": "20000000000000000"
+    }
+  }
+}

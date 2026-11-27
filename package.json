@@ -1,0 +1,18 @@
+{
+  "name": "agent-wallet-guard",
+  "version": "0.1.0",
+  "description": "Educational reference kit: a policy guard that sits between an autonomous AI agent and a wallet key, so the agent can trade within hard limits but cannot drain the wallet.",
+  "type": "module",
+  "license": "MIT",
+  "main": "src/index.mjs",
+  "exports": { ".": "./src/index.mjs" },
+  "bin": { "agent-wallet-guard": "bin/agent-wallet-guard.mjs" },
+  "files": ["src", "bin", "examples", "docs", "test", "DISCLAIMER.md", "LICENSE", "README.md"],
+  "scripts": {
+    "test": "node --test --test-timeout=30000 test/*.test.mjs",
+    "gates": "node --test --test-timeout=30000 test/gates.test.mjs",
+    "demo": "node examples/demo.mjs"
+  },
+  "engines": { "node": ">=22" },
+  "keywords": ["ai-agent", "wallet", "signer", "policy", "solana", "evm", "security", "education"]
+}
